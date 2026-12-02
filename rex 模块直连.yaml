@@ -1,0 +1,43 @@
+name: "夏恩播放CDN直连"
+description: "荐片、动漫巴士、AniCh番剧 CDN 强制直连，解决播放卡住、0KB/s"
+author: "custom"
+rules:
+  - domain_suffix:
+      match: "dytt-cinema.com"
+      policy: DIRECT
+  - domain_suffix:
+      match: "dytt-hot.com"
+      policy: DIRECT
+  - domain_suffix:
+      match: "dyttplay1.com"
+      policy: DIRECT
+  - domain_suffix:
+      match: "dytt-tvs.com"
+      policy: DIRECT
+  - domain_suffix:
+      match: "ztcgi.com"
+      policy: DIRECT
+  - domain_suffix:
+      match: "dytt-see.com"
+      policy: DIRECT
+  - domain_suffix:
+      match: "dytt-kan.com"
+      policy: DIRECT
+  - domain_suffix:
+      match: "baofeng12.com"
+      policy: DIRECT
+  - domain_suffix:
+      match: "fengbao13.com"
+      policy: DIRECT
+  - domain_suffix:
+      match: "modujx17.com"
+      policy: DIRECT
+  - domain_suffix:
+      match: "v1.adkwai.com"
+      policy: DIRECT
+  - domain_keyword:
+      match: "lzcdn"
+      policy: DIRECT
+  - domain_keyword:
+      match: "ffzy"
+      policy: DIRECT
